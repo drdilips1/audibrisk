@@ -1,0 +1,7 @@
+function e(e){(!isFinite(e)||e<0)&&(e=0),e=Math.floor(e);let t=Math.floor(e/3600),n=Math.floor(e%3600/60),r=e%60,i=t?String(n).padStart(2,`0`):String(n);return(t?t+`:`:``)+i+`:`+String(r).padStart(2,`0`)}function t(e){if(!e||!isFinite(e))return``;let t=Math.floor(e/3600),n=Math.round(e%3600/60);return t?`${t}h ${n}m`:`${n}m`}function n(e){if(e==null)return 0;if(typeof e==`number`)return e;let t=String(e).trim();return t.includes(`:`)?t.split(`:`).reduce((e,t)=>e*60+(parseFloat(t)||0),0):parseFloat(t)||0}var r;function i(e){if(!e)return``;Array.isArray(e)&&(e=e.join(`
+`));let t=String(e);return t.includes(`<`)&&(t=t.replace(/<br\s*\/?>/gi,`
+`).replace(/<\/p>/gi,`
+
+`).replace(/<(script|style)\b[\s\S]*?<\/\1>/gi,``).replace(/<[^>]*>/g,``)),t.includes(`&`)&&(r||(r=document.createElement(`textarea`)),r.innerHTML=t,t=r.value),t.replace(/\n{3,}/g,`
+
+`).trim()}function a(e){return Array.isArray(e)?e[0]:e}function o(e=``){let t=0;for(let n=0;n<e.length;n++)t=t*31+e.charCodeAt(n)|0;return Math.abs(t)%360}var s=e=>e,c=e=>s=e;function l(e){if(!e)return e;let t=s(String(e));return/media-amazon\.com|images-amazon\.com|ssl-images-amazon/.test(t)?t=t.replace(/\._[A-Z0-9_,]+_\.(jpg|jpeg|png)/i,`._SL500_.$1`):/mzstatic\.com/.test(t)?t=t.replace(/\/\d+x\d+(bb|cc)?(-\d+)?\.(jpg|png|webp)$/i,`/600x600bb.$3`):/covers\.openlibrary\.org/.test(t)?t=t.replace(/-S\.jpg/,`-M.jpg`):/books\.google|googleusercontent/.test(t)&&(t=t.replace(/&edge=curl/,``)),t}export{o as a,i as c,e as i,a as n,n as o,t as r,c as s,l as t};
