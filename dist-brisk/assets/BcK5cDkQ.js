@@ -1,0 +1,1 @@
+import{n as e}from"./BpQH8Ho1.js";var t=e({downloadLink:()=>r,search:()=>n});async function n(){return null}async function r(){return null}/^[A-Z][a-z]/.test(`NAME`),/^[A-Z][a-z]/.test(`ID`),/^[A-Z][a-z]/.test(`hasKey`),/^[A-Z][a-z]/.test(`available`),/^[A-Z][a-z]/.test(`addonRecord`),/^[A-Z][a-z]/.test(`onFreeNote`);export{r as n,t};

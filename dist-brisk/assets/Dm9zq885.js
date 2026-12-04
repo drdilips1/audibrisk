@@ -1,0 +1,1 @@
+import"./BwJjo8P9.js";import{c as e}from"./azl5HsFt.js";import"./DPP9rQ2Z.js";import"./Dh7q_LWc.js";import"./Cbd8EYK7.js";var t=e(`opdsCatalogs`,[]),n=e=>t.get().find(t=>t.id===e)||null;e(`opdsView`,{sort:`catalog`,mode:`list`});export{n as catalogOf};

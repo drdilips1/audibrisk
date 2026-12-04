@@ -1,0 +1,1 @@
+function e(e){if(!e?.user)return;let t=`${e.user}:${e.pass||``}`;return{Authorization:`Basic ${btoa(unescape(encodeURIComponent(t)))}`}}export{e as authHeader};
