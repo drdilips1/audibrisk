@@ -1,0 +1,19 @@
+{
+  "name": "audibrisk-ios",
+  "private": true,
+  "version": "1.0.16",
+  "description": "Audibrisk for iPhone — built from this kit by .github/workflows/ios.yml",
+  "dependencies": {
+    "@capacitor/core": "8.5.2",
+    "@capacitor/app": "8.1.1",
+    "@capacitor/browser": "8.0.4",
+    "@capacitor/splash-screen": "8.0.2",
+    "@capacitor/status-bar": "8.0.3",
+    "@capacitor/ios": "8.5.2",
+    "inkwell-files-ios": "file:ios-plugins/files",
+    "inkwell-player-ios": "file:ios-plugins/player"
+  },
+  "devDependencies": {
+    "@capacitor/cli": "8.5.2"
+  }
+}
