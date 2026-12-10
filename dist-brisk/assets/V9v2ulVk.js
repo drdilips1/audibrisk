@@ -1,0 +1,1 @@
+function e(){return null}/^[A-Z][a-z]/.test(`BASE`),/^[A-Z][a-z]/.test(`FORUM`),/^[A-Z][a-z]/.test(`NAME`),/^[A-Z][a-z]/.test(`ID`),/^[A-Z][a-z]/.test(`available`),/^[A-Z][a-z]/.test(`addonRecord`);export{e as search};
